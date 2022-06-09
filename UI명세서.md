@@ -1,9 +1,0 @@
-https://drive.google.com/open?id=1YNS2o4P9RGferrQAeEPYewST6E5nIt9M
-https://drive.google.com/open?id=1_XTPeyAj5776wxA65nHh5Qp1GnDKxMvk
-https://drive.google.com/open?id=1rXadhF5dGH9OscI2bAThup4J_le6CAWY
-https://drive.google.com/open?id=1WAckehbwECDNExxinBf0lHFNrFfyrmab
-https://drive.google.com/open?id=1bDShIDTBICxdcbcsB07wc2HBjyftbkAj
-https://drive.google.com/open?id=1h-bbKTIyGizUewtlVD_7EiOdhk5oGvoq
-https://drive.google.com/open?id=1lhJnhpsRWozBobZSW6zIzQAuiotbqWHR
-https://drive.google.com/open?id=1yGF-wq-fNXCyMrTSZgTQ6u8LoiiMjSYI
-https://drive.google.com/open?id=1ZABqolmzAZ_pBdJ9rHLPZl25gPlBfq0Y
