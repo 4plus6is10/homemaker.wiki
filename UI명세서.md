@@ -7,6 +7,7 @@
 ![리스트 상세화면](https://user-images.githubusercontent.com/97021735/179152391-4a3fa5ba-dc31-4fa2-90ff-541c9c43e2be.png)
 
 ## 장바구니
-![장바구니](https://user-images.githubusercontent.com/97021735/179152415-4752c498-8350-4861-8747-20ab603e6fa5.png)
+![장바구니](https://user-images.githubusercontent.com/97021735/179153246-9a85c7a4-492d-4209-aa87-d4eb38756410.png)
+
 
 https://drive.google.com/drive/folders/1G0wfbJmR8abSMWIHOSDK1Vnl2zfklkaS
