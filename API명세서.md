@@ -1,2 +1,1 @@
-![image](https://user-images.githubusercontent.com/71051838/171822110-272d091f-3d93-4271-94b1-ece4f8af9161.png)
-[API명세서](https://docs.google.com/spreadsheets/d/1AJpiDbdzfnyaQSBNIpJtIGlQDsvvNQaWI4av8xMslDc/edit#gid=0)
+![image](https://user-images.githubusercontent.com/97461823/180649747-adfced5d-7c9a-4f3b-a723-019a78d9942d.png)
